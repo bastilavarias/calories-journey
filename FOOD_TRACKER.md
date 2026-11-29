@@ -35,7 +35,7 @@ Record actual scale readings in Asia/Manila, preferably after using the bathroom
 
 ## Log: Sunday, 2026-11-29
 
-**Status:** OPEN — first meal and homemade buko shake ice candy logged; no morning weigh-in reported yet.
+**Status:** OPEN — first meal, snack and additional rice and pork meal logged; no morning weigh-in reported yet.
 
 ### Eaten / logged
 
@@ -45,11 +45,13 @@ Record actual scale readings in Asia/Manila, preferably after using the bathroom
 | Chicken afritada, thigh | 230 g cooked | ~350 | ~40 g | ~0 g | ~20 g | First meal; assumes bone-in, skin included, roughly 160 g edible meat; stewed rather than fried. Actual edible weight and skin consumption uncertain. |
 | Afritada vegetables, sauce and oil | 50 g | ~45 | ~1 g | ~8 g | ~1 g | First meal; remaining portion of 280 g afritada, with minimal oil as reported; exact recipe unknown. |
 | Homemade buko shake ice candy | 2 pieces, ~189 g combined on scale (wrappers possibly included) | ~260 | ~4 g | ~43 g | ~8 g | Snack; user approved revised provisional estimate of 260 kcal based on a creamy buko ice candy recipe comparison (~138 kcal/100 g). Actual recipe, milk/sugar quantities and net edible weight unknown; macros estimated. |
-| **Daily eaten subtotal** | | **~811** | **~48 g** | **~85 g** | **~29 g** | First meal and snack; estimates approximate |
+| Cooked white rice | 80 g | ~104 | ~2 g | ~23 g | ~0 g | Additional afternoon meal; plain cooked rice assumed. |
+| Deep-fried pork | 60 g | ~240 | ~12 g | ~0 g | ~21 g | Additional afternoon meal; provisional estimate, moderately fatty cut assumed; actual cut, coating and absorbed oil unknown. |
+| **Daily eaten subtotal** | | **~1,155** | **~62 g** | **~108 g** | **~50 g** | All reported meals and snacks; estimates approximate |
 
 ### November 29 totals
 
-**Estimated intake:** **811 kcal**, **~48 g protein**, **~85 g carbs**, **~29 g fat**. **Remaining:** ~1,089 kcal and ~92 g protein against daily targets. Includes two homemade buko shake ice candies at roughly 189 g combined and a user-approved revised provisional estimate of ~260 kcal; sugar, milk and coconut recipe unknown. Afritada total 280 g, includes 230 g chicken thigh assumed bone-in and 50 g vegetables/sauce with minimal oil. No morning weight reported. November 28 intake unknown and not counted as zero.
+**Estimated intake:** **1,155 kcal**, **~62 g protein**, **~108 g carbs**, **~50 g fat**. **Remaining:** ~745 kcal and ~78 g protein against daily targets. Includes additional 80 g cooked rice and 60 g deep-fried pork; pork cut and oil uncertain. Includes two homemade buko shake ice candies at roughly 189 g combined and a user-approved revised provisional estimate of ~260 kcal; sugar, milk and coconut recipe unknown. Afritada total 280 g, includes 230 g chicken thigh assumed bone-in and 50 g vegetables/sauce with minimal oil. No morning weight reported. November 28 intake unknown and not counted as zero.
 
 ---
 
