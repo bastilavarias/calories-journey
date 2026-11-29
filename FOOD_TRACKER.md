@@ -2,7 +2,7 @@
 
 **Owner:** Sebastian Curtis Lavarias  
 **Timezone:** Asia/Manila (Philippines)  
-**Updated:** 2026-11-29
+**Updated:** 2026-11-30
 **Canonical location:** `/home/sebastech/projects/calories-journey/FOOD_TRACKER.md`
 
 ## Current goals and baseline
@@ -32,6 +32,23 @@ Record actual scale readings in Asia/Manila, preferably after using the bathroom
 ## Untracked dates
 
 - 2026-11-28 (Day 6): User reported no food logging that day. Actual intake unknown; not a zero-calorie day. No weigh-in reported.
+
+## Log: Monday, 2026-11-30
+
+**Status:** OPEN — early morning drink logged; no weigh-in reported.
+
+### Eaten / logged
+
+| Meal / item | Portion | Estimated kcal | Estimated protein | Estimated carbs | Estimated fat | Notes |
+|---|---:|---:|---:|---:|---:|---|
+| Red Horse Extra Strong Beer | 500 mL | ~280 | — | — | — | Early morning drink; assigned to November 30 explicitly by user. Uses previous calorie estimate; macros unverified. |
+| **Daily eaten subtotal** | | **~280** | **~0 g** | **~0 g** | **~0 g** | Beer macros excluded; no food reported yet. |
+
+### November 30 totals
+
+**Estimated intake:** **280 kcal**; no food macros logged yet. **Remaining:** ~1,620 kcal and ~140 g protein against daily targets. No weigh-in reported. November 29 remains unchanged.
+
+---
 
 ## Log: Sunday, 2026-11-29
 
