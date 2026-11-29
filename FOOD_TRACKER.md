@@ -49,11 +49,12 @@ Record actual scale readings in Asia/Manila, preferably after using the bathroom
 | Deep-fried pork | 60 g | ~240 | ~12 g | ~0 g | ~21 g | Additional afternoon meal; provisional estimate, moderately fatty cut assumed; actual cut, coating and absorbed oil unknown. |
 | Cooked pancit bihon | ~100 g | ~150 | ~4 g | ~24 g | ~4 g | Pre-workout snack for anterior workout; regular cooked bihon, not instant; typical vegetables, meat and oil assumed, recipe unknown. |
 | Roasted chicken | 205 g edible (291 g minus 86 g bones) | ~472 | ~53 g | ~2 g | ~28 g | Dinner; generic roasted chicken, skin assumed consumed; cut and seasoning uncertain. No whey, eggs or mackerel consumed. |
-| **Daily eaten subtotal** | | **~1,777** | **~119 g** | **~134 g** | **~82 g** | All reported meals and snacks; estimates approximate |
+| Leon Extra Strong Beer | 500 mL | ~300 | — | — | — | Evening drink; provisional estimate assuming 7–8% ABV; label not verified. |
+| **Daily eaten subtotal** | | **~2,077** | **~119 g** | **~134 g** | **~82 g** | All reported intake; beer macros excluded; estimates approximate |
 
 ### November 29 totals
 
-**Estimated intake:** **1,777 kcal**, **~119 g protein**, **~134 g carbs**, **~82 g fat**. **Remaining:** ~123 kcal and ~21 g protein against daily targets. Dinner was 205 g edible roasted chicken after subtracting 86 g bones from 291 g; skin assumed consumed. No whey, eggs or mackerel counted. Includes approximately 100 g cooked pancit bihon; recipe unknown. Includes additional 80 g cooked rice and 60 g deep-fried pork; pork cut and oil uncertain. Includes two homemade buko shake ice candies at roughly 189 g combined and a user-approved revised provisional estimate of ~260 kcal; sugar, milk and coconut recipe unknown. Afritada total 280 g, includes 230 g chicken thigh assumed bone-in and 50 g vegetables/sauce with minimal oil. No morning weight reported. November 28 intake unknown and not counted as zero.
+**Estimated intake:** **2,077 kcal**, **~119 g protein**, **~134 g carbs**, **~82 g fat** (food macros only). **Daily target:** ~177 kcal over and ~21 g protein short. Includes 500 mL Leon Extra Strong Beer at provisional 300 kcal; ABV and nutrition unverified. Dinner was 205 g edible roasted chicken after subtracting 86 g bones from 291 g; skin assumed consumed. No whey, eggs or mackerel counted. Includes approximately 100 g cooked pancit bihon; recipe unknown. Includes additional 80 g cooked rice and 60 g deep-fried pork; pork cut and oil uncertain. Includes two homemade buko shake ice candies at roughly 189 g combined and a user-approved revised provisional estimate of ~260 kcal; sugar, milk and coconut recipe unknown. Afritada total 280 g, includes 230 g chicken thigh assumed bone-in and 50 g vegetables/sauce with minimal oil. No morning weight reported. November 28 intake unknown and not counted as zero.
 
 ---
 
