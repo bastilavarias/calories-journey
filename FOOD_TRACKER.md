@@ -2,7 +2,7 @@
 
 **Owner:** Sebastian Curtis Lavarias  
 **Timezone:** Asia/Manila (Philippines)  
-**Updated:** 2026-11-28
+**Updated:** 2026-11-29
 **Canonical location:** `/home/sebastech/projects/calories-journey/FOOD_TRACKER.md`
 
 ## Current goals and baseline
@@ -28,6 +28,29 @@ Record actual scale readings in Asia/Manila, preferably after using the bathroom
 | 2026-11-25 | 72.7 |
 | 2026-11-26 | 72.4 |
 | 2026-11-27 | 72.8 |
+
+## Untracked dates
+
+- 2026-11-28 (Day 6): User reported no food logging that day. Actual intake unknown; not a zero-calorie day. No weigh-in reported.
+
+## Log: Sunday, 2026-11-29
+
+**Status:** OPEN — first meal logged; no morning weigh-in reported yet.
+
+### Eaten / logged
+
+| Meal / item | Portion | Estimated kcal | Estimated protein | Estimated carbs | Estimated fat | Notes |
+|---|---|---:|---:|---:|---:|---|
+| Cooked white rice | 120 g | ~156 | ~3 g | ~34 g | ~0 g | First meal; plain cooked rice assumed. |
+| Chicken afritada, thigh | 230 g cooked | ~350 | ~40 g | ~0 g | ~20 g | First meal; assumes bone-in, skin included, roughly 160 g edible meat; stewed rather than fried. Actual edible weight and skin consumption uncertain. |
+| Afritada vegetables, sauce and oil | 50 g | ~45 | ~1 g | ~8 g | ~1 g | First meal; remaining portion of 280 g afritada, with minimal oil as reported; exact recipe unknown. |
+| **Daily eaten subtotal** | | **~551** | **~44 g** | **~42 g** | **~21 g** | First meal only; estimates approximate |
+
+### November 29 totals
+
+**Estimated intake:** **551 kcal**, **~44 g protein**, **~42 g carbs**, **~21 g fat**. **Remaining:** ~1,349 kcal and ~96 g protein against daily targets. Afritada total 280 g, includes 230 g chicken thigh assumed bone-in and 50 g vegetables/sauce with minimal oil. No morning weight reported. November 28 intake unknown and not counted as zero.
+
+---
 
 ## Log: Friday, 2026-11-27
 
