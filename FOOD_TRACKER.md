@@ -35,7 +35,7 @@ Record actual scale readings in Asia/Manila, preferably after using the bathroom
 
 ## Log: Sunday, 2026-11-29
 
-**Status:** OPEN — first meal logged; no morning weigh-in reported yet.
+**Status:** OPEN — first meal and homemade buko shake ice candy logged; no morning weigh-in reported yet.
 
 ### Eaten / logged
 
@@ -44,11 +44,12 @@ Record actual scale readings in Asia/Manila, preferably after using the bathroom
 | Cooked white rice | 120 g | ~156 | ~3 g | ~34 g | ~0 g | First meal; plain cooked rice assumed. |
 | Chicken afritada, thigh | 230 g cooked | ~350 | ~40 g | ~0 g | ~20 g | First meal; assumes bone-in, skin included, roughly 160 g edible meat; stewed rather than fried. Actual edible weight and skin consumption uncertain. |
 | Afritada vegetables, sauce and oil | 50 g | ~45 | ~1 g | ~8 g | ~1 g | First meal; remaining portion of 280 g afritada, with minimal oil as reported; exact recipe unknown. |
-| **Daily eaten subtotal** | | **~551** | **~44 g** | **~42 g** | **~21 g** | First meal only; estimates approximate |
+| Homemade buko shake ice candy | 2 pieces, ~189 g combined on scale (wrappers possibly included) | ~210 | ~3 g | ~36 g | ~6 g | Snack; provisional estimate for sweetened coconut-and-milk frozen treats at ~110 kcal/100 g. Recipe, milk/sugar quantities and net edible weight unknown. |
+| **Daily eaten subtotal** | | **~761** | **~47 g** | **~78 g** | **~27 g** | First meal and snack; estimates approximate |
 
 ### November 29 totals
 
-**Estimated intake:** **551 kcal**, **~44 g protein**, **~42 g carbs**, **~21 g fat**. **Remaining:** ~1,349 kcal and ~96 g protein against daily targets. Afritada total 280 g, includes 230 g chicken thigh assumed bone-in and 50 g vegetables/sauce with minimal oil. No morning weight reported. November 28 intake unknown and not counted as zero.
+**Estimated intake:** **761 kcal**, **~47 g protein**, **~78 g carbs**, **~27 g fat**. **Remaining:** ~1,139 kcal and ~93 g protein against daily targets. Includes two homemade buko shake ice candies at roughly 189 g combined and a very provisional ~210 kcal; sugar, milk and coconut recipe unknown. Afritada total 280 g, includes 230 g chicken thigh assumed bone-in and 50 g vegetables/sauce with minimal oil. No morning weight reported. November 28 intake unknown and not counted as zero.
 
 ---
 
