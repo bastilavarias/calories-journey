@@ -47,11 +47,12 @@ Record actual scale readings in Asia/Manila, preferably after using the bathroom
 | Homemade buko shake ice candy | 2 pieces, ~189 g combined on scale (wrappers possibly included) | ~260 | ~4 g | ~43 g | ~8 g | Snack; user approved revised provisional estimate of 260 kcal based on a creamy buko ice candy recipe comparison (~138 kcal/100 g). Actual recipe, milk/sugar quantities and net edible weight unknown; macros estimated. |
 | Cooked white rice | 80 g | ~104 | ~2 g | ~23 g | ~0 g | Additional afternoon meal; plain cooked rice assumed. |
 | Deep-fried pork | 60 g | ~240 | ~12 g | ~0 g | ~21 g | Additional afternoon meal; provisional estimate, moderately fatty cut assumed; actual cut, coating and absorbed oil unknown. |
-| **Daily eaten subtotal** | | **~1,155** | **~62 g** | **~108 g** | **~50 g** | All reported meals and snacks; estimates approximate |
+| Cooked pancit bihon | ~100 g | ~150 | ~4 g | ~24 g | ~4 g | Pre-workout snack for anterior workout; regular cooked bihon, not instant; typical vegetables, meat and oil assumed, recipe unknown. |
+| **Daily eaten subtotal** | | **~1,305** | **~66 g** | **~132 g** | **~54 g** | All reported meals and snacks; estimates approximate |
 
 ### November 29 totals
 
-**Estimated intake:** **1,155 kcal**, **~62 g protein**, **~108 g carbs**, **~50 g fat**. **Remaining:** ~745 kcal and ~78 g protein against daily targets. Includes additional 80 g cooked rice and 60 g deep-fried pork; pork cut and oil uncertain. Includes two homemade buko shake ice candies at roughly 189 g combined and a user-approved revised provisional estimate of ~260 kcal; sugar, milk and coconut recipe unknown. Afritada total 280 g, includes 230 g chicken thigh assumed bone-in and 50 g vegetables/sauce with minimal oil. No morning weight reported. November 28 intake unknown and not counted as zero.
+**Estimated intake:** **1,305 kcal**, **~66 g protein**, **~132 g carbs**, **~54 g fat**. **Remaining:** ~595 kcal and ~74 g protein against daily targets. Includes approximately 100 g cooked pancit bihon; recipe unknown. Includes additional 80 g cooked rice and 60 g deep-fried pork; pork cut and oil uncertain. Includes two homemade buko shake ice candies at roughly 189 g combined and a user-approved revised provisional estimate of ~260 kcal; sugar, milk and coconut recipe unknown. Afritada total 280 g, includes 230 g chicken thigh assumed bone-in and 50 g vegetables/sauce with minimal oil. No morning weight reported. November 28 intake unknown and not counted as zero.
 
 ---
 
