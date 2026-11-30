@@ -35,7 +35,7 @@ Record actual scale readings in Asia/Manila, preferably after using the bathroom
 
 ## Log: Monday, 2026-11-30
 
-**Status:** OPEN — evening baga logged; additional 155 g food reported as pattos, identity pending; no weigh-in reported.
+**Status:** OPEN — evening baga and Piattos logged; no weigh-in reported.
 
 ### Eaten / logged
 
@@ -47,11 +47,12 @@ Record actual scale readings in Asia/Manila, preferably after using the bathroom
 | Generic champorado with milk | 167 g | ~250 | ~5 g | ~44 g | ~6 g | Merienda; assumes weight includes milk topping; sugar and milk quantities unknown. |
 | Homemade buko ice candy | 192 g | ~264 | ~4 g | ~44 g | ~8 g | Snack; scaled from user-approved November 29 estimate of 260 kcal per 189 g; assumes same recipe. |
 | Sweetened chicken baga (bodega) | 85 g | ~180 | ~12 g | ~15 g | ~8 g | Evening street food; chicken lungs per user, sweet sauce and cooking oil assumed; recipe unknown. |
-| **Daily eaten subtotal** | | **~1,724** | **~55 g** | **~175 g** | **~58 g** | Beer macros excluded; estimates approximate. Additional 155 g food reported as pattos is awaiting identification and not included. |
+| Jack 'n Jill Piattos potato crisps | 155 g | ~826 | ~10 g | ~93 g | ~51 g | Evening snack; regular cheese flavor assumed, using 533 kcal, 6.7 g protein, 60 g carbs and 33.1 g fat per 100 g from https://filipino.is/shop/foods/snackdel/snacks-snackdel/jack-jill-piattos-cheese-85g/ ; actual flavor and package label unconfirmed. |
+| **Daily eaten subtotal** | | **~2,550** | **~65 g** | **~268 g** | **~109 g** | Beer macros excluded; estimates approximate. |
 
 ### November 30 totals
 
-**Estimated intake:** **1,724 kcal**, **~55 g protein**, **~175 g carbs**, **~58 g fat** (food macros only). **Remaining:** ~176 kcal and ~85 g protein against daily targets, before the additional 155 g food reported as pattos (identity pending). Includes 85 g sweetened chicken baga at provisional 180 kcal. Includes 192 g buko ice candy at ~264 kcal using yesterday's user-approved estimate; assumes same recipe. Includes 167 g champorado with milk estimated at 250 kcal; recipe unknown. Chowking meal estimated at 750 kcal; official nutrition unverified. No weigh-in reported. November 29 remains unchanged.
+**Estimated intake:** **2,550 kcal**, **~65 g protein**, **~268 g carbs**, **~109 g fat** (food macros only). **Daily target:** ~650 kcal over and ~75 g protein short. Includes 155 g Piattos estimated at 826 kcal; cheese flavor assumed. Includes 85 g sweetened chicken baga at provisional 180 kcal. Includes 192 g buko ice candy at ~264 kcal using yesterday's user-approved estimate; assumes same recipe. Includes 167 g champorado with milk estimated at 250 kcal; recipe unknown. Chowking meal estimated at 750 kcal; official nutrition unverified. No weigh-in reported. November 29 remains unchanged.
 
 ---
 
