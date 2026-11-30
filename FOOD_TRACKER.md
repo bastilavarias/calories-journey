@@ -35,7 +35,7 @@ Record actual scale readings in Asia/Manila, preferably after using the bathroom
 
 ## Log: Monday, 2026-11-30
 
-**Status:** OPEN — early morning drink, first meal and champorado logged; no weigh-in reported.
+**Status:** OPEN — early morning drink, first meal, champorado and buko ice candy logged; no weigh-in reported.
 
 ### Eaten / logged
 
@@ -45,11 +45,12 @@ Record actual scale readings in Asia/Manila, preferably after using the bathroom
 | Chowking pork Chao Fan | 1 standard serving | ~400 | ~10 g | ~62 g | ~12 g | First meal; estimated standard restaurant portion. |
 | Chowking Chinese-style fried chicken | 1 piece | ~350 | ~24 g | ~10 g | ~24 g | First meal; standard portion estimated; no extra gravy or drink counted. |
 | Generic champorado with milk | 167 g | ~250 | ~5 g | ~44 g | ~6 g | Merienda; assumes weight includes milk topping; sugar and milk quantities unknown. |
-| **Daily eaten subtotal** | | **~1,280** | **~39 g** | **~116 g** | **~42 g** | Beer macros excluded; estimates approximate. |
+| Homemade buko ice candy | 192 g | ~264 | ~4 g | ~44 g | ~8 g | Snack; scaled from user-approved November 29 estimate of 260 kcal per 189 g; assumes same recipe. |
+| **Daily eaten subtotal** | | **~1,544** | **~43 g** | **~160 g** | **~50 g** | Beer macros excluded; estimates approximate. |
 
 ### November 30 totals
 
-**Estimated intake:** **1,280 kcal**, **~39 g protein**, **~116 g carbs**, **~42 g fat** (food macros only). **Remaining:** ~620 kcal and ~101 g protein against daily targets. Includes 167 g champorado with milk estimated at 250 kcal; recipe unknown. Chowking meal estimated at 750 kcal; official nutrition unverified. No weigh-in reported. November 29 remains unchanged.
+**Estimated intake:** **1,544 kcal**, **~43 g protein**, **~160 g carbs**, **~50 g fat** (food macros only). **Remaining:** ~356 kcal and ~97 g protein against daily targets. Includes 192 g buko ice candy at ~264 kcal using yesterday's user-approved estimate; assumes same recipe. Includes 167 g champorado with milk estimated at 250 kcal; recipe unknown. Chowking meal estimated at 750 kcal; official nutrition unverified. No weigh-in reported. November 29 remains unchanged.
 
 ---
 
