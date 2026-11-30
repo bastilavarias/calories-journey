@@ -35,18 +35,20 @@ Record actual scale readings in Asia/Manila, preferably after using the bathroom
 
 ## Log: Monday, 2026-11-30
 
-**Status:** OPEN — early morning drink logged; no weigh-in reported.
+**Status:** OPEN — early morning drink and first meal logged; no weigh-in reported.
 
 ### Eaten / logged
 
 | Meal / item | Portion | Estimated kcal | Estimated protein | Estimated carbs | Estimated fat | Notes |
 |---|---:|---:|---:|---:|---:|---|
 | Red Horse Extra Strong Beer | 500 mL | ~280 | — | — | — | Early morning drink; assigned to November 30 explicitly by user. Uses previous calorie estimate; macros unverified. |
-| **Daily eaten subtotal** | | **~280** | **~0 g** | **~0 g** | **~0 g** | Beer macros excluded; no food reported yet. |
+| Chowking pork Chao Fan | 1 standard serving | ~400 | ~10 g | ~62 g | ~12 g | First meal; estimated standard restaurant portion. |
+| Chowking Chinese-style fried chicken | 1 piece | ~350 | ~24 g | ~10 g | ~24 g | First meal; standard portion estimated; no extra gravy or drink counted. |
+| **Daily eaten subtotal** | | **~1,030** | **~34 g** | **~72 g** | **~36 g** | Beer macros excluded; restaurant nutrition unverified. |
 
 ### November 30 totals
 
-**Estimated intake:** **280 kcal**; no food macros logged yet. **Remaining:** ~1,620 kcal and ~140 g protein against daily targets. No weigh-in reported. November 29 remains unchanged.
+**Estimated intake:** **1,030 kcal**, **~34 g protein**, **~72 g carbs**, **~36 g fat** (food macros only). **Remaining:** ~870 kcal and ~106 g protein against daily targets. Chowking meal estimated at 750 kcal; official nutrition unverified. No weigh-in reported. November 29 remains unchanged.
 
 ---
 
