@@ -44,11 +44,13 @@ Record actual scale readings in Asia/Manila, preferably after using the bathroom
 | Meal / item | Portion | Estimated kcal | Estimated protein | Estimated carbs | Estimated fat | Notes |
 |---|---:|---:|---:|---:|---:|---|
 | Cooked ground beef with corn and onions | 143 g combined | ~320 | ~27 g | ~9 g | ~20 g | First meal; assumes roughly 110 g cooked beef and 33 g corn/onions with a small amount of cooking oil. Fat content and ingredient proportions estimated from photo. |
-| **Daily eaten subtotal** | | **~320** | **~27 g** | **~9 g** | **~20 g** | Estimates approximate. |
+| Cooked white rice | 128 g | ~166 | ~3 g | ~36 g | ~0 g | First meal; plain cooked rice assumed. |
+| Boiled eggs | 104 g | ~161 | ~13 g | ~1 g | ~11 g | First meal; assumes edible weight without shells. |
+| **Daily eaten subtotal** | | **~647** | **~43 g** | **~46 g** | **~31 g** | Estimates approximate. |
 
 ### December 2 totals
 
-**Estimated intake:** **320 kcal**, **~27 g protein**, **~9 g carbs**, **~20 g fat**. **Remaining:** ~1,580 kcal and ~113 g protein against daily targets. No morning weigh-in reported.
+**Estimated intake:** **647 kcal**, **~43 g protein**, **~46 g carbs**, **~31 g fat**. **Remaining:** ~1,253 kcal and ~97 g protein against daily targets. No morning weigh-in reported.
 
 ---
 
