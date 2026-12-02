@@ -37,7 +37,7 @@ Record actual scale readings in Asia/Manila, preferably after using the bathroom
 
 ## Log: Wednesday, 2026-12-02
 
-**Status:** OPEN — first meal logged; no morning weigh-in reported.
+**Status:** OPEN — first meal and cheese muffin logged; no morning weigh-in reported.
 
 ### Eaten / logged
 
@@ -46,11 +46,12 @@ Record actual scale readings in Asia/Manila, preferably after using the bathroom
 | Cooked ground beef with corn and onions | 143 g combined | ~320 | ~27 g | ~9 g | ~20 g | First meal; assumes roughly 110 g cooked beef and 33 g corn/onions with a small amount of cooking oil. Fat content and ingredient proportions estimated from photo. |
 | Cooked white rice | 128 g | ~166 | ~3 g | ~36 g | ~0 g | First meal; plain cooked rice assumed. |
 | Boiled eggs | 104 g | ~161 | ~13 g | ~1 g | ~11 g | First meal; assumes edible weight without shells. |
-| **Daily eaten subtotal** | | **~647** | **~43 g** | **~46 g** | **~31 g** | Estimates approximate. |
+| DALI cheese muffin | 100 g | ~370 | ~10 g | ~31 g | ~23 g | Snack; generic cheese muffin reference (367 kcal per 100 g, USDA FDC 2707842; https://meal-plan.app/en/foods/cereal-grains-and-pasta/muffin-cheese/ and https://kcalhub.com/foods/muffin-cheese); DALI label unverified. |
+| **Daily eaten subtotal** | | **~1,017** | **~53 g** | **~77 g** | **~54 g** | Estimates approximate. |
 
 ### December 2 totals
 
-**Estimated intake:** **647 kcal**, **~43 g protein**, **~46 g carbs**, **~31 g fat**. **Remaining:** ~1,253 kcal and ~97 g protein against daily targets. No morning weigh-in reported.
+**Estimated intake:** **1,017 kcal**, **~53 g protein**, **~77 g carbs**, **~54 g fat**. **Remaining:** ~883 kcal and ~87 g protein against daily targets. Includes 100 g DALI cheese muffin at provisional 370 kcal; exact product label unverified. No morning weigh-in reported.
 
 ---
 
