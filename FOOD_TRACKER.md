@@ -2,7 +2,7 @@
 
 **Owner:** Sebastian Curtis Lavarias  
 **Timezone:** Asia/Manila (Philippines)  
-**Updated:** 2026-12-01
+**Updated:** 2026-12-02
 **Canonical location:** `/home/sebastech/projects/calories-journey/FOOD_TRACKER.md`
 
 ## Current goals and baseline
@@ -34,6 +34,23 @@ Record actual scale readings in Asia/Manila, preferably after using the bathroom
 - 2026-12-01 (Day 9): User reported no food logging today and a family buffet at The Alley by Vikings. Actual daily calories and macros unknown; not a zero-calorie day. No weigh-in reported.
 
 - 2026-11-28 (Day 6): User reported no food logging that day. Actual intake unknown; not a zero-calorie day. No weigh-in reported.
+
+## Log: Wednesday, 2026-12-02
+
+**Status:** OPEN — first meal logged; no morning weigh-in reported.
+
+### Eaten / logged
+
+| Meal / item | Portion | Estimated kcal | Estimated protein | Estimated carbs | Estimated fat | Notes |
+|---|---:|---:|---:|---:|---:|---|
+| Cooked ground beef with corn and onions | 143 g combined | ~320 | ~27 g | ~9 g | ~20 g | First meal; assumes roughly 110 g cooked beef and 33 g corn/onions with a small amount of cooking oil. Fat content and ingredient proportions estimated from photo. |
+| **Daily eaten subtotal** | | **~320** | **~27 g** | **~9 g** | **~20 g** | Estimates approximate. |
+
+### December 2 totals
+
+**Estimated intake:** **320 kcal**, **~27 g protein**, **~9 g carbs**, **~20 g fat**. **Remaining:** ~1,580 kcal and ~113 g protein against daily targets. No morning weigh-in reported.
+
+---
 
 ## Log: Monday, 2026-11-30
 
