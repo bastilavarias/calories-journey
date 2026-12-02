@@ -37,7 +37,7 @@ Record actual scale readings in Asia/Manila, preferably after using the bathroom
 
 ## Log: Wednesday, 2026-12-02
 
-**Status:** OPEN — first meal and cheese muffin logged; no morning weigh-in reported.
+**Status:** OPEN — first meal and snacks logged; no morning weigh-in reported.
 
 ### Eaten / logged
 
@@ -47,11 +47,13 @@ Record actual scale readings in Asia/Manila, preferably after using the bathroom
 | Cooked white rice | 128 g | ~166 | ~3 g | ~36 g | ~0 g | First meal; plain cooked rice assumed. |
 | Boiled eggs | 104 g | ~161 | ~13 g | ~1 g | ~11 g | First meal; assumes edible weight without shells. |
 | DALI cheese muffin | 100 g | ~370 | ~10 g | ~31 g | ~23 g | Snack; generic cheese muffin reference (367 kcal per 100 g, USDA FDC 2707842; https://meal-plan.app/en/foods/cereal-grains-and-pasta/muffin-cheese/ and https://kcalhub.com/foods/muffin-cheese); DALI label unverified. |
-| **Daily eaten subtotal** | | **~1,017** | **~53 g** | **~77 g** | **~54 g** | Estimates approximate. |
+| Angel's Burger Overload | Half of one sandwich | ~400 | ~17 g | ~33 g | ~22 g | Merienda; assumes same loaded sandwich as November 26 secret meal estimate; exact ingredients and official nutrition unverified. |
+| Swirly Bitz merienda | 1 usual saved recipe portion | ~265 | ~7 g | ~29 g | ~13 g | Assumes full usual homemade recipe. |
+| **Daily eaten subtotal** | | **~1,682** | **~77 g** | **~139 g** | **~89 g** | Estimates approximate. |
 
 ### December 2 totals
 
-**Estimated intake:** **1,017 kcal**, **~53 g protein**, **~77 g carbs**, **~54 g fat**. **Remaining:** ~883 kcal and ~87 g protein against daily targets. Includes 100 g DALI cheese muffin at provisional 370 kcal; exact product label unverified. No morning weigh-in reported.
+**Estimated intake:** **1,682 kcal**, **~77 g protein**, **~139 g carbs**, **~89 g fat**. **Remaining:** ~218 kcal and ~63 g protein against daily targets. Includes half Angel's Burger Overload at provisional 400 kcal and usual Swirly Bitz at 265 kcal. Includes 100 g DALI cheese muffin at provisional 370 kcal; exact product label unverified. No morning weigh-in reported.
 
 ---
 
